@@ -1,12 +1,14 @@
 # Fast Logic
 
-[![Latest release](https://img.shields.io/github/v/release/andrewmaiorov2010-source/Fast-Logic?display_name=tag)](https://github.com/andrewmaiorov2010-source/Fast-Logic/releases/latest)
+**[Get the JAR](https://github.com/TTERARUAA/Fast-Logic/releases/latest)** · [Report a bug](https://github.com/TTERARUAA/Fast-Logic/issues/new/choose) · [Русский](docs/README.ru.md)
+
+[![Latest release](https://img.shields.io/github/v/release/TTERARUAA/Fast-Logic?display_name=tag)](https://github.com/TTERARUAA/Fast-Logic/releases/latest)
 ![Mindustry 160.7](https://img.shields.io/badge/Mindustry-160.7-orange)
 ![Java 17](https://img.shields.io/badge/Java-17-blue)
 
-[Русская версия](docs/README.ru.md) · [Releases](https://github.com/andrewmaiorov2010-source/Fast-Logic/releases) · [Issues](https://github.com/andrewmaiorov2010-source/Fast-Logic/issues)
-
 **Fast Logic** is a Java plugin for Mindustry 160.7. It changes the instruction rate of the vanilla Micro, Logic, and Hyper Processors.
+
+For example, at 5× a Micro Processor runs 10 instructions per tick instead of 2. `wait` still uses normal game time.
 
 ## Features
 
@@ -26,7 +28,7 @@ The automatic Mindustry mod catalog lists this mod as **Fast Logic — Processor
 
 ### JAR
 
-1. Open [Releases](https://github.com/andrewmaiorov2010-source/Fast-Logic/releases/latest) and download `Fast-Logic-1.3.2.jar`.
+1. Open [Releases](https://github.com/TTERARUAA/Fast-Logic/releases/latest) and download `Fast-Logic-1.3.2.jar`.
 2. In Mindustry, choose **Mods → Import mod → Import file**, select the JAR, and restart the game.
 3. Open **Settings → Fast Logic** (Russian: **Настройки → Fast Logic — настройки процессоров**).
 
@@ -70,4 +72,4 @@ The script creates `build/Fast-Logic-1.3.2.jar`. It does not launch Mindustry or
 
 No license file is present for this project. The code is not licensed for reuse or redistribution by this repository; ask the owner before using it. The Mindustry API JAR is used only as a compile dependency and is not included in the mod.
 
-[Source](https://github.com/andrewmaiorov2010-source/Fast-Logic/tree/main) · [Issues](https://github.com/andrewmaiorov2010-source/Fast-Logic/issues) · [Releases](https://github.com/andrewmaiorov2010-source/Fast-Logic/releases)
+[Source](https://github.com/TTERARUAA/Fast-Logic/tree/main) · [Issues](https://github.com/TTERARUAA/Fast-Logic/issues) · [Releases](https://github.com/TTERARUAA/Fast-Logic/releases)
