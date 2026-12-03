@@ -1,4 +1,6 @@
-# Fast Logic
+# Fast Logic: Mindustry processor speed mod
+
+**По-русски:** мод на ускорение логических процессоров Mindustry: микро-, логический и гиперпроцессоры настраиваются отдельно. [Установка и настройки](docs/README.ru.md).
 
 **[Get the JAR](https://github.com/TTERARUAA/Fast-Logic/releases/latest)** · [Report a bug](https://github.com/TTERARUAA/Fast-Logic/issues/new/choose) · [Русский](docs/README.ru.md)
 
@@ -9,6 +11,10 @@
 **Fast Logic** is a Java plugin for Mindustry 160.7. It changes the instruction rate of the vanilla Micro, Logic, and Hyper Processors.
 
 For example, at 5× a Micro Processor runs 10 instructions per tick instead of 2. `wait` still uses normal game time.
+
+## How processor speed works
+
+**How do I speed up Mindustry logic processors?** Install Fast Logic, open **Settings → Fast Logic**, and set the multiplier for the processor you use. This raises its instructions per tick; it does not speed up the game or the `wait` instruction.
 
 ## Features
 
