@@ -1,8 +1,10 @@
 # Fast Logic
 
-[English](../README.md) · [Релизы](https://github.com/andrewmaiorov2010-source/Fast-Logic/releases) · [Сообщить об ошибке](https://github.com/andrewmaiorov2010-source/Fast-Logic/issues)
+**[Скачать JAR](https://github.com/TTERARUAA/Fast-Logic/releases/latest)** · [Сообщить об ошибке](https://github.com/TTERARUAA/Fast-Logic/issues/new/choose) · [English](../README.md)
 
 **Fast Logic** — Java-плагин для Mindustry 160.7, который меняет скорость выполнения инструкций стандартными процессорами Micro, Logic и Hyper.
+
+Пример: при 5× микропроцессор выполняет 10 инструкций за тик вместо 2. `wait` не ускоряется.
 
 ## Возможности
 
@@ -22,7 +24,7 @@
 
 ### Установка JAR-файла
 
-1. Откройте [последний релиз](https://github.com/andrewmaiorov2010-source/Fast-Logic/releases/latest) и скачайте `Fast-Logic-1.3.2.jar`.
+1. Откройте [последний релиз](https://github.com/TTERARUAA/Fast-Logic/releases/latest) и скачайте `Fast-Logic-1.3.2.jar`.
 2. В Mindustry выберите **Моды → Импорт мода → Импортировать файл**, укажите JAR и перезапустите игру.
 3. Настройки находятся в разделе **Настройки → Fast Logic**.
 
@@ -68,4 +70,4 @@
 
 В репозитории нет файла лицензии. Код не лицензирован для повторного использования или распространения; перед таким использованием свяжитесь с владельцем. JAR API Mindustry нужен только как зависимость компиляции и не входит в мод.
 
-[Исходный код](https://github.com/andrewmaiorov2010-source/Fast-Logic/tree/main) · [Issues](https://github.com/andrewmaiorov2010-source/Fast-Logic/issues) · [Релизы](https://github.com/andrewmaiorov2010-source/Fast-Logic/releases)
+[Исходный код](https://github.com/TTERARUAA/Fast-Logic/tree/main) · [Issues](https://github.com/TTERARUAA/Fast-Logic/issues) · [Релизы](https://github.com/TTERARUAA/Fast-Logic/releases)
